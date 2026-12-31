@@ -12,15 +12,16 @@ Ask your AI assistant to research public pages or edit a project in a visible br
 
 You need Node.js 22 or newer, a desktop browser and an assistant that supports local Model Context Protocol (MCP) servers over standard input and output (`stdio`) and can interpret screenshots.
 
-Download or clone the project. Open a terminal in the folder containing `package.json` and run these commands once per machine.
+Install the plugin from npm once per machine.
 
 ```sh
 node --version
-npm ci
-npm install --global .
+npm install --global go-agent-browser
 ```
 
-This registers `go-agent-browser` on your PATH. Keep the project folder in place because npm can link to it. If you move the folder, repeat the installation there. To remove the global command, run `npm uninstall --global go-agent-browser`.
+This registers `go-agent-browser` on your PATH. To remove the global command, run `npm uninstall --global go-agent-browser`.
+
+For development from a source checkout, run `npm ci` and `npm install --global .` in the project folder instead. Keep the folder in place because npm can link to it.
 
 Choose one setup below and keep any existing server entries. Everyone can use the same command regardless of where the project lives. The assistant starts the plugin automatically. No separate plugin API key is needed.
 
@@ -161,6 +162,8 @@ For example, inside the Codex server section add `env = { BROWSER_CHANNEL = "edg
 | An editor does not respond | Ask the assistant to pause. Complete the step yourself and check the result before resuming. |
 
 ## Optional installation checks
+
+The following tests require a source checkout with `npm ci` completed.
 
 Run `npm test` with Chrome installed. The test simulates approval, cancellation and handoff on a local demo page in headless Chrome. It does not test your assistant’s configuration or a live website.
 
