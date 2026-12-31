@@ -1,6 +1,7 @@
 {
   "name": "go-agent-browser",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "license": "MIT",
   "description": "Visible browser with a manual login handoff for MCP agents",
   "main": "server.js",
   "scripts": {

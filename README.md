@@ -8,6 +8,12 @@ Ask your AI assistant to research public pages or edit a project in a visible br
 
 [Setup](#setup) · [First task](#first-task) · [Permissions](#permissions) · [Responsibilities](#responsibilities) · [Tool guide](#tool-guide) · [Troubleshooting](#troubleshooting)
 
+## Contributing and license
+
+Everyone is welcome to contribute code, documentation, bug reports and browser compatibility tests. Read the [contribution guide](https://github.com/KANAGARAJ-M/go-agent-browser/blob/HEAD/CONTRIBUTING.md) or [open an issue](https://github.com/KANAGARAJ-M/go-agent-browser/issues).
+
+GoAgentBrowser is open source under the [MIT License](https://github.com/KANAGARAJ-M/go-agent-browser/blob/HEAD/LICENSE). You may use, modify and distribute it, including commercially. Keep the copyright and license notice in copies or substantial portions of the software.
+
 ## Setup
 
 You need Node.js 22 or newer, a desktop browser and an assistant that supports local Model Context Protocol (MCP) servers over standard input and output (`stdio`) and can interpret screenshots.
