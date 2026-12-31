@@ -1,0 +1,17 @@
+{
+  "name": "browser_plugin",
+  "version": "1.0.0",
+  "description": "Visible browser with a manual login handoff for MCP agents",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "playwright": "^1.66.1",
+    "zod": "^3.25.76"
+  }
+}
