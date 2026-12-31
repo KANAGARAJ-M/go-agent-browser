@@ -13,5 +13,13 @@
     "@modelcontextprotocol/sdk": "^1.32.3",
     "playwright": "^1.66.1",
     "zod": "^3.25.76"
-  }
+  },
+  "bin": {
+    "agent-browser-mcp": "server.js"
+  },
+  "files": [
+    "server.js",
+    "browsers.js",
+    "policy.js"
+  ]
 }

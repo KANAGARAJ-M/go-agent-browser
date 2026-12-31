@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { rules, origin, approve } from './policy.js'
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
