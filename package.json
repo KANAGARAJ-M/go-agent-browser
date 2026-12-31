@@ -1,5 +1,5 @@
 {
-  "name": "browser_plugin",
+  "name": "go-agent-browser",
   "version": "1.0.0",
   "description": "Visible browser with a manual login handoff for MCP agents",
   "main": "server.js",
@@ -15,7 +15,7 @@
     "zod": "^3.25.76"
   },
   "bin": {
-    "agent-browser-mcp": "server.js"
+    "go-agent-browser": "server.js"
   },
   "files": [
     "server.js",

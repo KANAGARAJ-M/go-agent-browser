@@ -1,4 +1,6 @@
-# Agent Browser
+# GoAgentBrowser
+
+A browser plugin for MCP assistants with task approval and manual sign-in.
 
 Ask your AI assistant to research public pages or edit a project in a visible browser. You review the task before the first site opens, sign in yourself when needed and get a summary of what the assistant did.
 
@@ -18,7 +20,7 @@ npm ci
 npm install --global .
 ```
 
-This registers `agent-browser-mcp` on your PATH. Keep the project folder in place because npm can link to it. If you move the folder, repeat the installation there. To remove the global command, run `npm uninstall --global browser_plugin`.
+This registers `go-agent-browser` on your PATH. Keep the project folder in place because npm can link to it. If you move the folder, repeat the installation there. To remove the global command, run `npm uninstall --global go-agent-browser`.
 
 Choose one setup below and keep any existing server entries. Everyone can use the same command regardless of where the project lives. The assistant starts the plugin automatically. No separate plugin API key is needed.
 
@@ -27,8 +29,8 @@ Choose one setup below and keep any existing server entries. Everyone can use th
 Add this section to your `config.toml`.
 
 ```toml
-[mcp_servers.agent_browser]
-command = "agent-browser-mcp"
+[mcp_servers.go-agent-browser]
+command = "go-agent-browser"
 args = []
 ```
 
@@ -39,8 +41,8 @@ Merge this entry into your existing server list.
 ```json
 {
   "mcpServers": {
-    "agent_browser": {
-      "command": "agent-browser-mcp",
+    "go-agent-browser": {
+      "command": "go-agent-browser",
       "args": []
     }
   }
@@ -51,12 +53,12 @@ Merge this entry into your existing server list.
 
 | Setting | Value |
 | --- | --- |
-| Name | `agent_browser` |
+| Name | `go-agent-browser` |
 | Transport | `stdio` |
-| Command | `agent-browser-mcp` |
+| Command | `go-agent-browser` |
 | Arguments | Leave empty |
 
-**Windows** If your client cannot launch npm commands directly, set the command to `cmd.exe` and the arguments to `["/d", "/c", "agent-browser-mcp.cmd"]`. Enter the three arguments separately in a form.
+**Windows** If your client cannot launch npm commands directly, set the command to `cmd.exe` and the arguments to `["/d", "/c", "go-agent-browser.cmd"]`. Enter the three arguments separately in a form.
 
 Restart your assistant or reload its MCP servers. Check that `browser_open` and `browser_report` appear in the tool list.
 
@@ -64,7 +66,7 @@ Restart your assistant or reload its MCP servers. Check that `browser_open` and 
 
 Paste this prompt into your assistant. No account is needed.
 
-> Use Agent Browser in observe mode to open https://example.com. Tell me the heading you see. Stay on this site, close the session and summarize what you did.
+> Use GoAgentBrowser in observe mode to open https://example.com. Tell me the heading you see. Stay on this site, close the session and summarize what you did.
 
 1. **Review the request.** Check the proposed goal, allowed websites and permission mode in the browser. Expect only `https://example.com` and **Observe**.
 2. **Approve or cancel.** Click **Approve this task** within 50 seconds if everything matches. Otherwise click **Cancel**. If approval expires, ask the assistant to try again when you’re ready.
@@ -86,7 +88,7 @@ The agent cannot add sites or upgrade permissions during a session. A changed ta
 
 Specify the project, exact change and stopping point. Try this example on a copy you own.
 
-> Use Agent Browser in Edge in interactive mode. Open Canva and pause for me to sign in. In “Demo copy” only, change the first title to “Summer 2026”. Verify the result on screen. Stop before exporting, publishing or sharing. Close the session and report unfinished work.
+> Use GoAgentBrowser in Edge in interactive mode. Open Canva and pause for me to sign in. In “Demo copy” only, change the first title to “Summer 2026”. Verify the result on screen. Stop before exporting, publishing or sharing. Close the session and report unfinished work.
 
 1. Wait for **Agent paused** in the **Resume agent** tab. If it doesn’t appear, ask the assistant to call `browser_handoff` before entering private information.
 2. Sign in directly on the website. During handoff, only reporting and closing remain available to the agent through this plugin.
@@ -151,7 +153,7 @@ For example, inside the Codex server section add `env = { BROWSER_CHANNEL = "edg
 
 | Problem | What to do |
 | --- | --- |
-| Tools are missing | Run `where.exe agent-browser-mcp` on Windows or `command -v agent-browser-mcp` on macOS/Linux. Ensure your assistant inherits the npm global command directory on PATH and restart it. |
+| Tools are missing | Run `where.exe go-agent-browser` on Windows or `command -v go-agent-browser` on macOS/Linux. Ensure your assistant inherits the npm global command directory on PATH and restart it. |
 | Browser fails to launch | Check the browser installation and configured executable path. |
 | Sign-in redirects to a blocked site | Verify the sign-in provider independently. Start a new task with its exact origin only if you trust it. |
 | Resume tab was closed | Close the session and start again. |

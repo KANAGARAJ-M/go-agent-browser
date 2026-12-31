@@ -5,7 +5,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { names, selectBrowser, launchBrowser } from './browsers.js'
 import { z } from 'zod'
 
-const server = new McpServer({ name: 'agent-browser', version: '1.0.0' }, {
+const server = new McpServer({ name: 'go-agent-browser', version: '1.0.0' }, {
   instructions: rules
 })
 let active, browser, context, page, paused = false, busy = false
